@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:55:51.272Z",
+  "generatedAt": "2026-12-01T03:13:49.772Z",
   "repo": "tamimbuteful1-prog/design-autopilot",
   "control": {
     "paused": false,
@@ -19,6 +19,45 @@
     "timezone": "Asia/Riyadh"
   },
   "entries": [
+    {
+      "id": "2026-12-01-C041",
+      "date": "2026-12-01",
+      "code": "C041",
+      "category": {
+        "ar": "تصميم منتج",
+        "en": "Product Design"
+      },
+      "subject": {
+        "ar": "زجاجة مياه ذكية",
+        "en": "Smart water bottle"
+      },
+      "brand": "Maa",
+      "style": "Editorial",
+      "palette": {
+        "name": "Sand & Navy",
+        "colors": [
+          "#EFE9DF",
+          "#14213D",
+          "#D98E04",
+          "#14213D"
+        ]
+      },
+      "status": "test",
+      "title": "خدمة تصميم المنتجات — وش نقدم لك؟",
+      "videoUrl": null,
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/46566818360",
+      "plannedAt": "2026-12-01T16:00:00.000Z",
+      "buffer": null,
+      "issue": null,
+      "qa": {
+        "passed": 24,
+        "total": 24,
+        "failed": []
+      },
+      "error": null,
+      "updatedAt": "2026-12-01T03:13:49.538Z",
+      "thumb": "thumbs/2026-12-01-C041.jpg"
+    },
     {
       "id": "2026-11-29-C040",
       "date": "2026-11-29",
