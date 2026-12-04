@@ -11377,6 +11377,325 @@
       ],
       "plannedAt": "2026-12-03T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/47136995008"
+    },
+    {
+      "id": "2026-12-05-C044",
+      "date": "2026-12-05",
+      "status": "test",
+      "idea": {
+        "category": "dashboard",
+        "subjectKey": "ecommerce",
+        "styleKey": "soft",
+        "paletteKey": "midnight-violet",
+        "fingerprint": "9b373d0e3a4124bd",
+        "conceptNo": 44,
+        "code": "C044",
+        "date": "2026-12-05",
+        "brand": "Cartly",
+        "subject": {
+          "ar": "لوحة تحكم لمتجر إلكتروني",
+          "en": "E-commerce operations"
+        },
+        "categoryMeta": {
+          "ar": "لوحة تحكم",
+          "en": "Dashboard"
+        },
+        "icon": "cart",
+        "shape": null,
+        "palette": {
+          "key": "midnight-violet",
+          "name": "Midnight Violet",
+          "mode": "dark",
+          "bg": "#0D0B1A",
+          "surface": "#17142B",
+          "surface2": "#211D3A",
+          "ink": "#F2F0FF",
+          "muted": "#A39FC2",
+          "line": "#2E2950",
+          "accent": "#8B7CFF",
+          "accent2": "#3FE0C5",
+          "accentInk": "#0D0B1A"
+        },
+        "style": {
+          "key": "soft",
+          "name": "Soft UI",
+          "radius": 28,
+          "border": 0,
+          "shadow": "0 30px 60px -20px rgba(0,0,0,.25)",
+          "heading": "Inter",
+          "weight": 700,
+          "tracking": -1.5
+        },
+        "content": {
+          "title": "Store performance",
+          "nav": [
+            "Overview",
+            "Orders",
+            "Products",
+            "Customers",
+            "Marketing"
+          ],
+          "kpis": [
+            {
+              "label": "Sales",
+              "value": "85k SAR",
+              "delta": "+7%"
+            },
+            {
+              "label": "Orders",
+              "value": "1768",
+              "delta": "+12%"
+            },
+            {
+              "label": "Conversion",
+              "value": "2.9%",
+              "delta": "+0.4%"
+            },
+            {
+              "label": "Returns",
+              "value": "1.2%",
+              "delta": "-0.3%"
+            }
+          ],
+          "series": [
+            46,
+            44,
+            53,
+            51,
+            46,
+            45,
+            46,
+            45,
+            46,
+            57,
+            67,
+            69
+          ],
+          "series2": [
+            22,
+            21,
+            24,
+            24,
+            25,
+            23,
+            24,
+            26,
+            26,
+            27,
+            31,
+            29
+          ],
+          "bars": [
+            {
+              "label": "Apparel",
+              "value": 61
+            },
+            {
+              "label": "Home",
+              "value": 37
+            },
+            {
+              "label": "Beauty",
+              "value": 53
+            },
+            {
+              "label": "Tech",
+              "value": 28
+            }
+          ],
+          "table": [
+            [
+              "#10482",
+              "Linen shirt",
+              "189 SAR",
+              "Shipped"
+            ],
+            [
+              "#10481",
+              "Desk lamp",
+              "320 SAR",
+              "Packing"
+            ],
+            [
+              "#10480",
+              "Face serum",
+              "95 SAR",
+              "Delivered"
+            ],
+            [
+              "#10479",
+              "Earbuds",
+              "410 SAR",
+              "Shipped"
+            ]
+          ]
+        },
+        "seed": "2026-12-05:43#0"
+      },
+      "createdAt": "2026-12-04T21:13:26.248Z",
+      "log": [
+        {
+          "at": "2026-12-04T21:13:26.248Z",
+          "msg": "idea chosen: dashboard / ecommerce / soft / midnight-violet"
+        },
+        {
+          "at": "2026-12-04T21:14:08.740Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-04T21:14:10.083Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-04T21:14:10.186Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-04T21:14:10.186Z",
+      "copy": {
+        "title": "تصميم لوحات التحكم باحترافية 🔥",
+        "caption": "تصميم لوحات التحكم باحترافية 🔥\n\nوش تحصل معنا:\n✅ مؤشرات واضحة بنظرة\n✅ رسوم بيانية سهلة القراءة\n✅ نظام تصميم قابل للتوسع\n\nاحفظ الفيديو، وتواصل معانا على الخاص لمشروعك 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C044) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#dashboard #dashboarddesign #saasdesign #softui #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#dashboard",
+          "#dashboarddesign",
+          "#saasdesign",
+          "#softui",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-05-C044/2026-12-05-C044.mp4",
+        "sha256": "d1f72d71d777efe546261684fe1cffeb39e120ce09d76842a6646c7d703ba009",
+        "bytes": 3722644,
+        "thumb": "out/2026-12-05-C044/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "3.72 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.6 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-2.8 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "31 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "412 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#dashboard #dashboarddesign #saasdesign #softui #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "9b373d0e3a4124bd"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "d1f72d71d777"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-05"
+        }
+      ],
+      "plannedAt": "2026-12-05T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/47426359220"
     }
   ]
 }
