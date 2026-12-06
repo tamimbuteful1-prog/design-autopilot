@@ -11696,6 +11696,290 @@
       ],
       "plannedAt": "2026-12-05T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/47426359220"
+    },
+    {
+      "id": "2026-12-06-C045",
+      "date": "2026-12-06",
+      "status": "test",
+      "idea": {
+        "category": "website",
+        "subjectKey": "roastery",
+        "styleKey": "editorial",
+        "paletteKey": "emerald-night",
+        "fingerprint": "fcf89f3b6cfdd94a",
+        "conceptNo": 45,
+        "code": "C045",
+        "date": "2026-12-06",
+        "brand": "Ember Bean",
+        "subject": {
+          "ar": "موقع لمحمصة قهوة",
+          "en": "Coffee roastery e-shop"
+        },
+        "categoryMeta": {
+          "ar": "موقع إلكتروني",
+          "en": "Website"
+        },
+        "icon": "cup",
+        "shape": null,
+        "palette": {
+          "key": "emerald-night",
+          "name": "Emerald Night",
+          "mode": "dark",
+          "bg": "#06140F",
+          "surface": "#0D221A",
+          "surface2": "#133026",
+          "ink": "#E9FBF2",
+          "muted": "#86B3A0",
+          "line": "#1C3F32",
+          "accent": "#2BD98A",
+          "accent2": "#F2C14E",
+          "accentInk": "#06140F"
+        },
+        "style": {
+          "key": "editorial",
+          "name": "Editorial",
+          "radius": 4,
+          "border": 1,
+          "shadow": "none",
+          "heading": "Playfair Display",
+          "weight": 600,
+          "tracking": -0.5
+        },
+        "content": {
+          "nav": [
+            "Shop",
+            "Subscriptions",
+            "Origins",
+            "Cafés"
+          ],
+          "heroTitle": "Small-batch coffee, roasted every Monday",
+          "heroSub": "Traceable beans from 11 farms, delivered fresh.",
+          "cta": "Shop beans",
+          "features": [
+            {
+              "title": "Traceable",
+              "body": "Know the farm, altitude and harvest.",
+              "icon": "map"
+            },
+            {
+              "title": "Fresh roast",
+              "body": "Shipped within 48 hours of roasting.",
+              "icon": "sun"
+            },
+            {
+              "title": "Brew guides",
+              "body": "Recipes for V60, Chemex and espresso.",
+              "icon": "cup"
+            }
+          ],
+          "stats": [
+            [
+              "11",
+              "Farms"
+            ],
+            [
+              "48h",
+              "Roast to door"
+            ],
+            [
+              "6",
+              "Origins"
+            ]
+          ],
+          "pricing": [
+            {
+              "name": "Taster",
+              "price": "89 SAR",
+              "items": [
+                "3 × 100g",
+                "Monthly"
+              ]
+            },
+            {
+              "name": "Daily",
+              "price": "149 SAR",
+              "items": [
+                "2 × 250g",
+                "Monthly"
+              ]
+            },
+            {
+              "name": "Office",
+              "price": "399 SAR",
+              "items": [
+                "2kg",
+                "Bi-weekly"
+              ]
+            }
+          ],
+          "steps": null
+        },
+        "seed": "2026-12-06:44#0"
+      },
+      "createdAt": "2026-12-06T20:56:50.876Z",
+      "log": [
+        {
+          "at": "2026-12-06T20:56:50.877Z",
+          "msg": "idea chosen: website / roastery / editorial / emerald-night"
+        },
+        {
+          "at": "2026-12-06T20:57:36.495Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-06T20:57:38.079Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-06T20:57:38.083Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-06T20:57:38.083Z",
+      "copy": {
+        "title": "خدمة تصميم المواقع وصفحات الهبوط — وش نقدم لك؟",
+        "caption": "خدمة تصميم المواقع وصفحات الهبوط — وش نقدم لك؟\n\nوش تحصل معنا:\n✅ صفحة رئيسية تقنع الزائر\n✅ تصميم متجاوب مع الجوال\n✅ جاهز للتطوير مباشرة\n\nجاهزين نبدأ مشروعك — تواصل معانا على الخاص 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C045) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#webdesign #landingpage #websitedesign #editorialdesign #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#webdesign",
+          "#landingpage",
+          "#websitedesign",
+          "#editorialdesign",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-06-C045/2026-12-06-C045.mp4",
+        "sha256": "5b331c7ef3447b85458e8e136cad70d9b4c8e053681460a22f6e2b63756f6fcf",
+        "bytes": 5175820,
+        "thumb": "out/2026-12-06-C045/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "5.18 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.6 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-3 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "46 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "433 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#webdesign #landingpage #websitedesign #editorialdesign #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "fcf89f3b6cfdd94a"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "5b331c7ef344"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-06"
+        }
+      ],
+      "plannedAt": "2026-12-06T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/47700713988"
     }
   ]
 }
