@@ -12226,6 +12226,246 @@
       ],
       "plannedAt": "2026-12-08T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/47972147551"
+    },
+    {
+      "id": "2026-12-09-C047",
+      "date": "2026-12-09",
+      "status": "test",
+      "idea": {
+        "category": "product",
+        "subjectKey": "lamp",
+        "styleKey": "brutal",
+        "paletteKey": "ocean-dark",
+        "fingerprint": "4d7f9cedb93b9975",
+        "conceptNo": 47,
+        "code": "C047",
+        "date": "2026-12-09",
+        "brand": "Lumo",
+        "subject": {
+          "ar": "مصباح مكتبي قابل للطي",
+          "en": "Folding desk lamp"
+        },
+        "categoryMeta": {
+          "ar": "تصميم منتج",
+          "en": "Product Design"
+        },
+        "icon": "sun",
+        "shape": "lamp",
+        "palette": {
+          "key": "ocean-dark",
+          "name": "Deep Ocean",
+          "mode": "dark",
+          "bg": "#071A24",
+          "surface": "#0E2733",
+          "surface2": "#143443",
+          "ink": "#E8F6FA",
+          "muted": "#8DB3C1",
+          "line": "#1E4253",
+          "accent": "#3CC3E8",
+          "accent2": "#FFB547",
+          "accentInk": "#071A24"
+        },
+        "style": {
+          "key": "brutal",
+          "name": "Neo-Brutalism",
+          "radius": 6,
+          "border": 3,
+          "shadow": "10px 10px 0 0 var(--ink)",
+          "heading": "Space Grotesk",
+          "weight": 700,
+          "tracking": -1
+        },
+        "content": {
+          "specs": [
+            [
+              "Output",
+              "529 lm"
+            ],
+            [
+              "Colour temp",
+              "2700–6500K"
+            ],
+            [
+              "Charging",
+              "USB-C + Qi"
+            ],
+            [
+              "Arm",
+              "3-axis hinge"
+            ]
+          ],
+          "materials": [
+            "Aluminium",
+            "Walnut base",
+            "Frosted diffuser"
+          ]
+        },
+        "seed": "2026-12-09:46#0"
+      },
+      "createdAt": "2026-12-08T23:47:59.866Z",
+      "log": [
+        {
+          "at": "2026-12-08T23:47:59.866Z",
+          "msg": "idea chosen: product / lamp / brutal / ocean-dark"
+        },
+        {
+          "at": "2026-12-08T23:48:44.624Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-08T23:48:46.045Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-08T23:48:46.049Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-08T23:48:46.049Z",
+      "copy": {
+        "title": "تصميم المنتجات باحترافية 🔥",
+        "caption": "تصميم المنتجات باحترافية 🔥\n\nوش تحصل معنا:\n✅ تصميم شكل المنتج\n✅ مواصفات وخامات مدروسة\n✅ تشكيلة ألوان متكاملة\n\nجاهزين نبدأ مشروعك — تواصل معانا على الخاص 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C047) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#productdesign #industrialdesign #3ddesign #neobrutalism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#productdesign",
+          "#industrialdesign",
+          "#3ddesign",
+          "#neobrutalism",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-09-C047/2026-12-09-C047.mp4",
+        "sha256": "e7dc79cdac59a8668e47f2077334d627dd79c1c09cc0512260f8242463b1fc40",
+        "bytes": 3617217,
+        "thumb": "out/2026-12-09-C047/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "3.62 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.7 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-2 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "27 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "408 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#productdesign #industrialdesign #3ddesign #neobrutalism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "4d7f9cedb93b9975"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "e7dc79cdac59"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-09"
+        }
+      ],
+      "plannedAt": "2026-12-09T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/48189987197"
     }
   ]
 }
