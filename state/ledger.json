@@ -13290,6 +13290,270 @@
       ],
       "plannedAt": "2026-12-12T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/48940093507"
+    },
+    {
+      "id": "2026-12-13-C051",
+      "date": "2026-12-13",
+      "status": "test",
+      "idea": {
+        "category": "website",
+        "subjectKey": "fintech",
+        "styleKey": "brutal",
+        "paletteKey": "arctic",
+        "fingerprint": "319d905f1b3554df",
+        "conceptNo": 51,
+        "code": "C051",
+        "date": "2026-12-13",
+        "brand": "Coinless",
+        "subject": {
+          "ar": "صفحة هبوط لتطبيق مالي",
+          "en": "Fintech app landing page"
+        },
+        "categoryMeta": {
+          "ar": "موقع إلكتروني",
+          "en": "Website"
+        },
+        "icon": "wallet",
+        "shape": null,
+        "palette": {
+          "key": "arctic",
+          "name": "Arctic",
+          "mode": "light",
+          "bg": "#EAF0F7",
+          "surface": "#FFFFFF",
+          "surface2": "#F2F6FB",
+          "ink": "#0F1B2D",
+          "muted": "#56657A",
+          "line": "#D8E1EC",
+          "accent": "#2563EB",
+          "accent2": "#F97362",
+          "accentInk": "#FFFFFF"
+        },
+        "style": {
+          "key": "brutal",
+          "name": "Neo-Brutalism",
+          "radius": 6,
+          "border": 3,
+          "shadow": "10px 10px 0 0 var(--ink)",
+          "heading": "Space Grotesk",
+          "weight": 700,
+          "tracking": -1
+        },
+        "content": {
+          "nav": [
+            "Personal",
+            "Business",
+            "Security",
+            "Get the app"
+          ],
+          "heroTitle": "Money that moves as fast as you do",
+          "heroSub": "Instant transfers, smart budgets and zero hidden fees.",
+          "cta": "Get the app",
+          "features": [
+            {
+              "title": "Instant transfers",
+              "body": "Send to anyone in seconds.",
+              "icon": "bolt"
+            },
+            {
+              "title": "Smart budgets",
+              "body": "Automatic categories and alerts.",
+              "icon": "chart"
+            },
+            {
+              "title": "Bank-grade security",
+              "body": "Biometrics and card controls.",
+              "icon": "check"
+            }
+          ],
+          "stats": [
+            [
+              "0",
+              "Hidden fees"
+            ],
+            [
+              "3 sec",
+              "Transfers"
+            ],
+            [
+              "24/7",
+              "Support"
+            ]
+          ],
+          "pricing": null,
+          "steps": [
+            "Download",
+            "Verify",
+            "Fund",
+            "Spend"
+          ]
+        },
+        "seed": "2026-12-13:50#0"
+      },
+      "createdAt": "2026-12-13T04:55:40.273Z",
+      "log": [
+        {
+          "at": "2026-12-13T04:55:40.274Z",
+          "msg": "idea chosen: website / fintech / brutal / arctic"
+        },
+        {
+          "at": "2026-12-13T04:56:25.076Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-13T04:56:26.589Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-13T04:56:26.594Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-13T04:56:26.594Z",
+      "copy": {
+        "title": "تبي موقع يجيب عملاء؟ نصمم لك موقعك ✨",
+        "caption": "تبي موقع يجيب عملاء؟ نصمم لك موقعك ✨\n\nوش تحصل معنا:\n✅ صفحة رئيسية تقنع الزائر\n✅ تصميم متجاوب مع الجوال\n✅ جاهز للتطوير مباشرة\n\nاحفظ الفيديو، وتواصل معانا على الخاص لمشروعك 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C051) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#webdesign #landingpage #websitedesign #neobrutalism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#webdesign",
+          "#landingpage",
+          "#websitedesign",
+          "#neobrutalism",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-13-C051/2026-12-13-C051.mp4",
+        "sha256": "4b26ddcd0e9f5f658750050123da94061dfea2b33c4411afd7046518e7c259c3",
+        "bytes": 4720029,
+        "thumb": "out/2026-12-13-C051/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "4.72 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.7 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-2.6 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "36 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "422 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#webdesign #landingpage #websitedesign #neobrutalism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "319d905f1b3554df"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "4b26ddcd0e9f"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-13"
+        }
+      ],
+      "plannedAt": "2026-12-13T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/49068998055"
     }
   ]
 }
