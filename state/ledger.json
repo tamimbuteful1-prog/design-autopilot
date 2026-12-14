@@ -13554,6 +13554,250 @@
       ],
       "plannedAt": "2026-12-13T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/49068998055"
+    },
+    {
+      "id": "2026-12-14-C052",
+      "date": "2026-12-14",
+      "status": "test",
+      "idea": {
+        "category": "uiux",
+        "subjectKey": "checkout",
+        "styleKey": "soft",
+        "paletteKey": "terracotta",
+        "fingerprint": "746336a0fb9bd45b",
+        "conceptNo": 52,
+        "code": "C052",
+        "date": "2026-12-14",
+        "brand": "Basket",
+        "subject": {
+          "ar": "إعادة تصميم تجربة الدفع (Checkout)",
+          "en": "Checkout flow redesign"
+        },
+        "categoryMeta": {
+          "ar": "تجربة مستخدم UI/UX",
+          "en": "UI/UX Flow"
+        },
+        "icon": "cart",
+        "shape": null,
+        "palette": {
+          "key": "terracotta",
+          "name": "Terracotta",
+          "mode": "light",
+          "bg": "#F6EEE7",
+          "surface": "#FFFAF5",
+          "surface2": "#F1E4D8",
+          "ink": "#2A1A12",
+          "muted": "#7A6253",
+          "line": "#E6D5C6",
+          "accent": "#B94E28",
+          "accent2": "#2E5E6E",
+          "accentInk": "#FFFFFF"
+        },
+        "style": {
+          "key": "soft",
+          "name": "Soft UI",
+          "radius": 28,
+          "border": 0,
+          "shadow": "0 30px 60px -20px rgba(0,0,0,.25)",
+          "heading": "Inter",
+          "weight": 700,
+          "tracking": -1.5
+        },
+        "content": {
+          "flow": [
+            {
+              "title": "Your cart",
+              "body": "2 items · Free delivery over 200 SAR",
+              "cta": "Checkout"
+            },
+            {
+              "title": "Delivery",
+              "body": "Choose a delivery slot that suits you.",
+              "cta": "Continue to payment",
+              "options": [
+                "Today 18–20",
+                "Tomorrow 10–12",
+                "Tomorrow 16–18"
+              ]
+            },
+            {
+              "title": "Order placed",
+              "body": "We will message you when it ships.",
+              "cta": "Track order"
+            }
+          ],
+          "principle": [
+            "Fewer form fields",
+            "Visible progress",
+            "Trust signals at payment"
+          ]
+        },
+        "seed": "2026-12-14:51#0"
+      },
+      "createdAt": "2026-12-14T03:59:35.106Z",
+      "log": [
+        {
+          "at": "2026-12-14T03:59:35.106Z",
+          "msg": "idea chosen: uiux / checkout / soft / terracotta"
+        },
+        {
+          "at": "2026-12-14T04:00:35.941Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-14T04:00:37.835Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-14T04:00:37.840Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-14T04:00:37.840Z",
+      "copy": {
+        "title": "تجربة المستخدم UI/UX باحترافية 🔥",
+        "caption": "تجربة المستخدم UI/UX باحترافية 🔥\n\nوش تحصل معنا:\n✅ دراسة رحلة المستخدم\n✅ نموذج تفاعلي قبل البرمجة\n✅ نظام تصميم متكامل\n\nتبي تصميم زي كذا لمشروعك؟ تواصل معانا على الخاص 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C052) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#uiux #uxdesign #designsystem #softui #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#uiux",
+          "#uxdesign",
+          "#designsystem",
+          "#softui",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-14-C052/2026-12-14-C052.mp4",
+        "sha256": "7e5b6a11e2309e08d5c84797ed71c7c14a589243ce19c1e579ba1ae9d2ad6014",
+        "bytes": 4584724,
+        "thumb": "out/2026-12-14-C052/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "4.58 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.7 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-3.3 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "33 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "403 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#uiux #uxdesign #designsystem #softui #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "746336a0fb9bd45b"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "7e5b6a11e230"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-14"
+        }
+      ],
+      "plannedAt": "2026-12-14T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/49209056565"
     }
   ]
 }
