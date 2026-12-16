@@ -14264,6 +14264,286 @@
       ],
       "plannedAt": "2026-12-16T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/49732098843"
+    },
+    {
+      "id": "2026-12-17-C055",
+      "date": "2026-12-17",
+      "status": "test",
+      "idea": {
+        "category": "mobile",
+        "subjectKey": "budget",
+        "styleKey": "soft",
+        "paletteKey": "graphite-lime",
+        "fingerprint": "553be595ee449fec",
+        "conceptNo": 55,
+        "code": "C055",
+        "date": "2026-12-17",
+        "brand": "Ledgr",
+        "subject": {
+          "ar": "تطبيق لإدارة الميزانية الشخصية",
+          "en": "Personal budget"
+        },
+        "categoryMeta": {
+          "ar": "تطبيق جوال",
+          "en": "Mobile App"
+        },
+        "icon": "wallet",
+        "shape": null,
+        "palette": {
+          "key": "graphite-lime",
+          "name": "Graphite Lime",
+          "mode": "dark",
+          "bg": "#111312",
+          "surface": "#1A1D1B",
+          "surface2": "#232725",
+          "ink": "#F1F5EF",
+          "muted": "#9AA39C",
+          "line": "#2D322F",
+          "accent": "#C6F432",
+          "accentInk": "#111312",
+          "accent2": "#7AA7FF"
+        },
+        "style": {
+          "key": "soft",
+          "name": "Soft UI",
+          "radius": 28,
+          "border": 0,
+          "shadow": "0 30px 60px -20px rgba(0,0,0,.25)",
+          "heading": "Inter",
+          "weight": 700,
+          "tracking": -1.5
+        },
+        "content": {
+          "greeting": "Hi, Omar",
+          "heroTitle": "Available balance",
+          "heroValue": "$9,910",
+          "heroSub": "Spent 53% of monthly plan",
+          "chips": [
+            "Week",
+            "Month",
+            "Year"
+          ],
+          "list": [
+            {
+              "title": "Groceries",
+              "sub": "12 transactions",
+              "meta": "-$236",
+              "icon": "cart"
+            },
+            {
+              "title": "Transport",
+              "sub": "Metro & fuel",
+              "meta": "-$53",
+              "icon": "bolt"
+            },
+            {
+              "title": "Freelance income",
+              "sub": "Invoice #204",
+              "meta": "+$2048",
+              "icon": "star"
+            }
+          ],
+          "detail": {
+            "title": "Savings goal",
+            "subtitle": "New laptop · Dec",
+            "stats": [
+              [
+                "Saved",
+                "$851"
+              ],
+              [
+                "Goal",
+                "$1,800"
+              ],
+              [
+                "Left",
+                "7 wks"
+              ]
+            ],
+            "progress": 45,
+            "cta": "Add to savings"
+          },
+          "stats": {
+            "title": "Spending",
+            "value": "$1877",
+            "bars": [
+              77,
+              52,
+              31,
+              51,
+              84,
+              74,
+              65
+            ],
+            "label": "Daily spending"
+          }
+        },
+        "seed": "2026-12-17:54#0"
+      },
+      "createdAt": "2026-12-16T21:24:55.690Z",
+      "log": [
+        {
+          "at": "2026-12-16T21:24:55.690Z",
+          "msg": "idea chosen: mobile / budget / soft / graphite-lime"
+        },
+        {
+          "at": "2026-12-16T21:25:50.066Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-16T21:25:51.572Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-16T21:25:51.577Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-16T21:25:51.577Z",
+      "copy": {
+        "title": "عندك فكرة تطبيق؟ نصممه لك باحترافية ✨",
+        "caption": "عندك فكرة تطبيق؟ نصممه لك باحترافية ✨\n\nوش تحصل معنا:\n✅ واجهات iOS و Android\n✅ تجربة استخدام سهلة\n✅ ملفات جاهزة للمبرمج\n\nاحفظ الفيديو، وتواصل معانا على الخاص لمشروعك 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C055) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#mobileapp #appdesign #uidesign #softui #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#mobileapp",
+          "#appdesign",
+          "#uidesign",
+          "#softui",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-17-C055/2026-12-17-C055.mp4",
+        "sha256": "3624404ecbb7b62b427346990a49b4ef488b7dbb89f1c92df278344aaed68fe3",
+        "bytes": 4166505,
+        "thumb": "out/2026-12-17-C055/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "4.17 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.6 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-2.1 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "37 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "403 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#mobileapp #appdesign #uidesign #softui #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "553be595ee449fec"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "3624404ecbb7"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-17"
+        }
+      ],
+      "plannedAt": "2026-12-17T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/49908476379"
     }
   ]
 }
