@@ -14544,6 +14544,325 @@
       ],
       "plannedAt": "2026-12-17T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/49908476379"
+    },
+    {
+      "id": "2026-12-18-C056",
+      "date": "2026-12-18",
+      "status": "test",
+      "idea": {
+        "category": "dashboard",
+        "subjectKey": "logistics",
+        "styleKey": "minimal",
+        "paletteKey": "midnight-violet",
+        "fingerprint": "57333c14cc8ab531",
+        "conceptNo": 56,
+        "code": "C056",
+        "date": "2026-12-18",
+        "brand": "Fleetwise",
+        "subject": {
+          "ar": "لوحة تحكم لإدارة أسطول التوصيل",
+          "en": "Delivery fleet operations"
+        },
+        "categoryMeta": {
+          "ar": "لوحة تحكم",
+          "en": "Dashboard"
+        },
+        "icon": "map",
+        "shape": null,
+        "palette": {
+          "key": "midnight-violet",
+          "name": "Midnight Violet",
+          "mode": "dark",
+          "bg": "#0D0B1A",
+          "surface": "#17142B",
+          "surface2": "#211D3A",
+          "ink": "#F2F0FF",
+          "muted": "#A39FC2",
+          "line": "#2E2950",
+          "accent": "#8B7CFF",
+          "accent2": "#3FE0C5",
+          "accentInk": "#0D0B1A"
+        },
+        "style": {
+          "key": "minimal",
+          "name": "Swiss Minimal",
+          "radius": 14,
+          "border": 1,
+          "shadow": "0 1px 0 rgba(0,0,0,.04)",
+          "heading": "Space Grotesk",
+          "weight": 600,
+          "tracking": -1.2
+        },
+        "content": {
+          "title": "Fleet today",
+          "nav": [
+            "Live map",
+            "Drivers",
+            "Orders",
+            "Vehicles",
+            "Reports"
+          ],
+          "kpis": [
+            {
+              "label": "Deliveries",
+              "value": "1302",
+              "delta": "+11%"
+            },
+            {
+              "label": "On-time",
+              "value": "99%",
+              "delta": "+1.9%"
+            },
+            {
+              "label": "Avg. ETA",
+              "value": "32 min",
+              "delta": "-3 min"
+            },
+            {
+              "label": "Active vans",
+              "value": "98",
+              "delta": "+6"
+            }
+          ],
+          "series": [
+            36,
+            42,
+            53,
+            57,
+            56,
+            65,
+            74,
+            74,
+            80,
+            82,
+            84,
+            94
+          ],
+          "series2": [
+            27,
+            27,
+            29,
+            26,
+            24,
+            27,
+            35,
+            40,
+            45,
+            50,
+            56,
+            61
+          ],
+          "bars": [
+            {
+              "label": "North",
+              "value": 53
+            },
+            {
+              "label": "South",
+              "value": 76
+            },
+            {
+              "label": "East",
+              "value": 68
+            },
+            {
+              "label": "West",
+              "value": 32
+            }
+          ],
+          "table": [
+            [
+              "VAN-214",
+              "A. Hassan",
+              "Olaya",
+              "On route"
+            ],
+            [
+              "VAN-118",
+              "M. Saleh",
+              "Malqa",
+              "Delivered"
+            ],
+            [
+              "VAN-301",
+              "S. Fahad",
+              "Hittin",
+              "Delayed"
+            ],
+            [
+              "VAN-077",
+              "R. Nasser",
+              "Yasmin",
+              "On route"
+            ]
+          ]
+        },
+        "seed": "2026-12-18:55#0"
+      },
+      "createdAt": "2026-12-18T17:54:37.698Z",
+      "log": [
+        {
+          "at": "2026-12-18T17:54:37.698Z",
+          "msg": "idea chosen: dashboard / logistics / minimal / midnight-violet"
+        },
+        {
+          "at": "2026-12-18T17:55:20.087Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-18T17:55:21.324Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-18T17:55:21.328Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-18T17:55:21.328Z",
+      "copy": {
+        "title": "خدمة تصميم لوحات التحكم — وش نقدم لك؟",
+        "caption": "خدمة تصميم لوحات التحكم — وش نقدم لك؟\n\nوش تحصل معنا:\n✅ مؤشرات واضحة بنظرة\n✅ رسوم بيانية سهلة القراءة\n✅ نظام تصميم قابل للتوسع\n\nجاهزين نبدأ مشروعك — تواصل معانا على الخاص 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C056) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#dashboard #dashboarddesign #saasdesign #minimaldesign #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#dashboard",
+          "#dashboarddesign",
+          "#saasdesign",
+          "#minimaldesign",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-18-C056/2026-12-18-C056.mp4",
+        "sha256": "c19a7fa2c63b71e0ab6ead548d94b2987e937f9fecc5652d342a678d2288ff99",
+        "bytes": 3670423,
+        "thumb": "out/2026-12-18-C056/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "3.67 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.6 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-2.5 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "37 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "423 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#dashboard #dashboarddesign #saasdesign #minimaldesign #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "57333c14cc8ab531"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "c19a7fa2c63b"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-18"
+        }
+      ],
+      "plannedAt": "2026-12-18T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/50354365434"
     }
   ]
 }
