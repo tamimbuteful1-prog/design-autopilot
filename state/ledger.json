@@ -14863,6 +14863,270 @@
       ],
       "plannedAt": "2026-12-18T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/50354365434"
+    },
+    {
+      "id": "2026-12-19-C057",
+      "date": "2026-12-19",
+      "status": "test",
+      "idea": {
+        "category": "website",
+        "subjectKey": "skincare",
+        "styleKey": "brutal",
+        "paletteKey": "blush",
+        "fingerprint": "6be95f6e0f4a2df5",
+        "conceptNo": 57,
+        "code": "C057",
+        "date": "2026-12-19",
+        "brand": "Nadaa",
+        "subject": {
+          "ar": "موقع لعلامة عناية بالبشرة",
+          "en": "Skincare brand"
+        },
+        "categoryMeta": {
+          "ar": "موقع إلكتروني",
+          "en": "Website"
+        },
+        "icon": "drop",
+        "shape": null,
+        "palette": {
+          "key": "blush",
+          "name": "Blush & Ink",
+          "mode": "light",
+          "bg": "#F9ECEC",
+          "surface": "#FFFFFF",
+          "surface2": "#F6E1E1",
+          "ink": "#221417",
+          "muted": "#7A5F64",
+          "line": "#EDD6D7",
+          "accent": "#B3264B",
+          "accent2": "#3A3A8C",
+          "accentInk": "#FFFFFF"
+        },
+        "style": {
+          "key": "brutal",
+          "name": "Neo-Brutalism",
+          "radius": 6,
+          "border": 3,
+          "shadow": "10px 10px 0 0 var(--ink)",
+          "heading": "Space Grotesk",
+          "weight": 700,
+          "tracking": -1
+        },
+        "content": {
+          "nav": [
+            "Shop",
+            "Routine finder",
+            "Ingredients",
+            "About"
+          ],
+          "heroTitle": "Fewer steps. Better skin.",
+          "heroSub": "Clinically tested essentials made for hot climates.",
+          "cta": "Find my routine",
+          "features": [
+            {
+              "title": "Climate-ready",
+              "body": "Lightweight textures for heat and humidity.",
+              "icon": "sun"
+            },
+            {
+              "title": "Clean actives",
+              "body": "Niacinamide, ceramides, no fillers.",
+              "icon": "drop"
+            },
+            {
+              "title": "Refillable",
+              "body": "Glass bottles with refill pouches.",
+              "icon": "leaf"
+            }
+          ],
+          "stats": [
+            [
+              "4",
+              "Essentials"
+            ],
+            [
+              "0",
+              "Fragrance"
+            ],
+            [
+              "100%",
+              "Refillable"
+            ]
+          ],
+          "pricing": null,
+          "steps": [
+            "Cleanse",
+            "Treat",
+            "Hydrate",
+            "Protect"
+          ]
+        },
+        "seed": "2026-12-19:56#0"
+      },
+      "createdAt": "2026-12-19T17:18:16.139Z",
+      "log": [
+        {
+          "at": "2026-12-19T17:18:16.139Z",
+          "msg": "idea chosen: website / skincare / brutal / blush"
+        },
+        {
+          "at": "2026-12-19T17:19:10.294Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-19T17:19:12.107Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-19T17:19:12.113Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-19T17:19:12.113Z",
+      "copy": {
+        "title": "خدمة تصميم المواقع وصفحات الهبوط — وش نقدم لك؟",
+        "caption": "خدمة تصميم المواقع وصفحات الهبوط — وش نقدم لك؟\n\nوش تحصل معنا:\n✅ صفحة رئيسية تقنع الزائر\n✅ تصميم متجاوب مع الجوال\n✅ جاهز للتطوير مباشرة\n\nجاهزين نبدأ مشروعك — تواصل معانا على الخاص 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C057) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#webdesign #landingpage #websitedesign #neobrutalism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#webdesign",
+          "#landingpage",
+          "#websitedesign",
+          "#neobrutalism",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-19-C057/2026-12-19-C057.mp4",
+        "sha256": "0f04e8c434ad3eee10851d65f9a404236a1fc9cc5b7239b98352a79cd6f90fb8",
+        "bytes": 4535917,
+        "thumb": "out/2026-12-19-C057/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "4.54 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.7 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-3 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "46 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "430 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#webdesign #landingpage #websitedesign #neobrutalism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "6be95f6e0f4a2df5"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "0f04e8c434ad"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-19"
+        }
+      ],
+      "plannedAt": "2026-12-19T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/50516275655"
     }
   ]
 }
