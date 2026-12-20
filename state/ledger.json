@@ -15127,6 +15127,251 @@
       ],
       "plannedAt": "2026-12-19T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/50516275655"
+    },
+    {
+      "id": "2026-12-20-C058",
+      "date": "2026-12-20",
+      "status": "test",
+      "idea": {
+        "category": "uiux",
+        "subjectKey": "design-system",
+        "styleKey": "soft",
+        "paletteKey": "sage-light",
+        "fingerprint": "bf058fa7923d10ad",
+        "conceptNo": 58,
+        "code": "C058",
+        "date": "2026-12-20",
+        "brand": "Prism UI",
+        "subject": {
+          "ar": "نظام تصميم ومكونات واجهة",
+          "en": "Design system components"
+        },
+        "categoryMeta": {
+          "ar": "تجربة مستخدم UI/UX",
+          "en": "UI/UX Flow"
+        },
+        "icon": "grid",
+        "shape": null,
+        "palette": {
+          "key": "sage-light",
+          "name": "Sage",
+          "mode": "light",
+          "bg": "#EEF1EA",
+          "surface": "#FFFFFF",
+          "surface2": "#F5F7F2",
+          "ink": "#18211B",
+          "muted": "#5D6B60",
+          "line": "#DCE3D8",
+          "accent": "#2F6B4F",
+          "accent2": "#E8B04B",
+          "accentInk": "#FFFFFF"
+        },
+        "style": {
+          "key": "soft",
+          "name": "Soft UI",
+          "radius": 28,
+          "border": 0,
+          "shadow": "0 30px 60px -20px rgba(0,0,0,.25)",
+          "heading": "Inter",
+          "weight": 700,
+          "tracking": -1.5
+        },
+        "content": {
+          "flow": [
+            {
+              "title": "Buttons",
+              "body": "Primary, secondary and ghost with clear states.",
+              "cta": "Primary"
+            },
+            {
+              "title": "Form fields",
+              "body": "Labels, helper text and validation.",
+              "cta": "Submit",
+              "options": [
+                "Default",
+                "Focus",
+                "Error",
+                "Disabled"
+              ]
+            },
+            {
+              "title": "Feedback",
+              "body": "Toasts, banners and empty states.",
+              "cta": "Undo"
+            }
+          ],
+          "principle": [
+            "8-point spacing grid",
+            "Tokenised colour",
+            "Accessible contrast"
+          ]
+        },
+        "seed": "2026-12-20:57#0"
+      },
+      "createdAt": "2026-12-20T17:30:45.106Z",
+      "log": [
+        {
+          "at": "2026-12-20T17:30:45.106Z",
+          "msg": "idea chosen: uiux / design-system / soft / sage-light"
+        },
+        {
+          "at": "2026-12-20T17:31:44.275Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-20T17:31:46.141Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-20T17:31:46.150Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-20T17:31:46.150Z",
+      "copy": {
+        "title": "عملاؤك يتوهون في منتجك؟ نصمم لهم تجربة سهلة ✨",
+        "caption": "عملاؤك يتوهون في منتجك؟ نصمم لهم تجربة سهلة ✨\n\nوش تحصل معنا:\n✅ دراسة رحلة المستخدم\n✅ نموذج تفاعلي قبل البرمجة\n✅ نظام تصميم متكامل\n\nتبي تصميم زي كذا لمشروعك؟ تواصل معانا على الخاص 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C058) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#uiux #uxdesign #designsystem #softui #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#uiux",
+          "#uxdesign",
+          "#designsystem",
+          "#softui",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-20-C058/2026-12-20-C058.mp4",
+        "sha256": "948996557376901bc92e7bc13b1ea240f9c8a872e7d55c73b7bb48ab5428978d",
+        "bytes": 4843837,
+        "thumb": "out/2026-12-20-C058/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "4.84 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.7 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-2.6 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "45 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "415 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#uiux #uxdesign #designsystem #softui #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "bf058fa7923d10ad"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "948996557376"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-20"
+        }
+      ],
+      "plannedAt": "2026-12-20T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/50656994637"
     }
   ]
 }
