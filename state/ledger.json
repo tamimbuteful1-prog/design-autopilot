@@ -15372,6 +15372,247 @@
       ],
       "plannedAt": "2026-12-20T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/50656994637"
+    },
+    {
+      "id": "2026-12-22-C059",
+      "date": "2026-12-22",
+      "status": "test",
+      "idea": {
+        "category": "product",
+        "subjectKey": "speaker",
+        "styleKey": "glass",
+        "paletteKey": "citrus",
+        "fingerprint": "2d6688ee56c12f24",
+        "conceptNo": 59,
+        "code": "C059",
+        "date": "2026-12-22",
+        "brand": "Sawt",
+        "subject": {
+          "ar": "سماعة ذكية منزلية",
+          "en": "Smart home speaker"
+        },
+        "categoryMeta": {
+          "ar": "تصميم منتج",
+          "en": "Product Design"
+        },
+        "icon": "play",
+        "shape": "speaker",
+        "palette": {
+          "key": "citrus",
+          "name": "Citrus Pop",
+          "mode": "light",
+          "bg": "#FFF8E6",
+          "surface": "#FFFFFF",
+          "surface2": "#FFF1C9",
+          "ink": "#1C1A12",
+          "muted": "#6E6A55",
+          "line": "#F0E3B8",
+          "accent": "#1F3DFF",
+          "accent2": "#FF6B3D",
+          "accentInk": "#FFFFFF"
+        },
+        "style": {
+          "key": "glass",
+          "name": "Glassmorphism",
+          "radius": 32,
+          "border": 1,
+          "shadow": "0 40px 80px -30px rgba(0,0,0,.45)",
+          "heading": "Inter",
+          "weight": 600,
+          "tracking": -1.2,
+          "glass": true
+        },
+        "content": {
+          "specs": [
+            [
+              "Drivers",
+              "2 × 40mm"
+            ],
+            [
+              "Battery",
+              "18 h"
+            ],
+            [
+              "Weight",
+              "508 g"
+            ],
+            [
+              "Fabric",
+              "Recycled PET"
+            ]
+          ],
+          "materials": [
+            "Knit fabric",
+            "Anodised aluminium",
+            "Silicone base"
+          ]
+        },
+        "seed": "2026-12-22:58#0"
+      },
+      "createdAt": "2026-12-21T21:18:50.149Z",
+      "log": [
+        {
+          "at": "2026-12-21T21:18:50.149Z",
+          "msg": "idea chosen: product / speaker / glass / citrus"
+        },
+        {
+          "at": "2026-12-21T21:19:43.893Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-21T21:19:45.434Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-21T21:19:45.521Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-21T21:19:45.521Z",
+      "copy": {
+        "title": "عندك منتج جديد؟ نصمم شكله من الصفر ✨",
+        "caption": "عندك منتج جديد؟ نصمم شكله من الصفر ✨\n\nوش تحصل معنا:\n✅ تصميم شكل المنتج\n✅ مواصفات وخامات مدروسة\n✅ تشكيلة ألوان متكاملة\n\nتبي تصميم زي كذا لمشروعك؟ تواصل معانا على الخاص 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C059) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#productdesign #industrialdesign #3ddesign #glassmorphism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#productdesign",
+          "#industrialdesign",
+          "#3ddesign",
+          "#glassmorphism",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-22-C059/2026-12-22-C059.mp4",
+        "sha256": "ea12d272d4339b4a7b7f2f2ceb40bad2391589a55d09bfda4d714b8254c858ef",
+        "bytes": 4035315,
+        "thumb": "out/2026-12-22-C059/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "4.04 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.6 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-3.2 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "36 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "423 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#productdesign #industrialdesign #3ddesign #glassmorphism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "2d6688ee56c12f24"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "ea12d272d433"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-22"
+        }
+      ],
+      "plannedAt": "2026-12-22T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/50901362651"
     }
   ]
 }
