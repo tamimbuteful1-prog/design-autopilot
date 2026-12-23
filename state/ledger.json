@@ -15613,6 +15613,231 @@
       ],
       "plannedAt": "2026-12-22T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/50901362651"
+    },
+    {
+      "id": "2026-12-23-C060",
+      "date": "2026-12-23",
+      "status": "test",
+      "idea": {
+        "category": "packaging",
+        "subjectKey": "cosmetic-tube",
+        "styleKey": "brutal",
+        "paletteKey": "graphite-lime",
+        "fingerprint": "c7a99b533c3222cd",
+        "conceptNo": 60,
+        "code": "C060",
+        "date": "2026-12-23",
+        "brand": "Bareform",
+        "subject": {
+          "ar": "تغليف أنبوب كريم للبشرة",
+          "en": "Skincare tube"
+        },
+        "categoryMeta": {
+          "ar": "تصميم تغليف",
+          "en": "Packaging"
+        },
+        "icon": "drop",
+        "shape": "tube",
+        "palette": {
+          "key": "graphite-lime",
+          "name": "Graphite Lime",
+          "mode": "dark",
+          "bg": "#111312",
+          "surface": "#1A1D1B",
+          "surface2": "#232725",
+          "ink": "#F1F5EF",
+          "muted": "#9AA39C",
+          "line": "#2D322F",
+          "accent": "#C6F432",
+          "accentInk": "#111312",
+          "accent2": "#7AA7FF"
+        },
+        "style": {
+          "key": "brutal",
+          "name": "Neo-Brutalism",
+          "radius": 6,
+          "border": 3,
+          "shadow": "10px 10px 0 0 var(--ink)",
+          "heading": "Space Grotesk",
+          "weight": 700,
+          "tracking": -1
+        },
+        "content": {
+          "productName": "Daily Gel Cream",
+          "descriptor": "For all skin types",
+          "notes": [
+            "Fragrance free",
+            "Dermatologist tested",
+            "Recyclable tube"
+          ],
+          "weight": "50 ml"
+        },
+        "seed": "2026-12-23:59#0"
+      },
+      "createdAt": "2026-12-23T19:19:30.600Z",
+      "log": [
+        {
+          "at": "2026-12-23T19:19:30.601Z",
+          "msg": "idea chosen: packaging / cosmetic-tube / brutal / graphite-lime"
+        },
+        {
+          "at": "2026-12-23T19:20:24.674Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-23T19:20:26.511Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-23T19:20:26.516Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-23T19:20:26.516Z",
+      "copy": {
+        "title": "خدمة تصميم التغليف — وش نقدم لك؟",
+        "caption": "خدمة تصميم التغليف — وش نقدم لك؟\n\nوش تحصل معنا:\n✅ ملصق يخطف العين على الرف\n✅ تشكيلة لكل النكهات\n✅ ملفات جاهزة للطباعة\n\nاحفظ الفيديو، وتواصل معانا على الخاص لمشروعك 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C060) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#packagingdesign #branding #labeldesign #neobrutalism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#packagingdesign",
+          "#branding",
+          "#labeldesign",
+          "#neobrutalism",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-23-C060/2026-12-23-C060.mp4",
+        "sha256": "cda40f04f35003bee5217840ef8de04e2a4396de79497b64d277536c37b026b9",
+        "bytes": 3939810,
+        "thumb": "out/2026-12-23-C060/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "3.94 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.6 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-2.8 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "32 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "416 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#packagingdesign #branding #labeldesign #neobrutalism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "c7a99b533c3222cd"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "cda40f04f350"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-23"
+        }
+      ],
+      "plannedAt": "2026-12-23T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/51417129482"
     }
   ]
 }
