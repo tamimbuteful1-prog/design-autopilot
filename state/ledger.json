@@ -15838,6 +15838,604 @@
       ],
       "plannedAt": "2026-12-23T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/51417129482"
+    },
+    {
+      "id": "2026-12-24-C061",
+      "date": "2026-12-24",
+      "status": "qa_failed",
+      "idea": {
+        "category": "mobile",
+        "subjectKey": "sleep",
+        "styleKey": "soft",
+        "paletteKey": "arctic",
+        "fingerprint": "d1a49be9c9e3a917",
+        "conceptNo": 61,
+        "code": "C061",
+        "date": "2026-12-24",
+        "brand": "Nocturne",
+        "subject": {
+          "ar": "تطبيق لتتبع النوم",
+          "en": "Sleep tracker"
+        },
+        "categoryMeta": {
+          "ar": "تطبيق جوال",
+          "en": "Mobile App"
+        },
+        "icon": "moon",
+        "shape": null,
+        "palette": {
+          "key": "arctic",
+          "name": "Arctic",
+          "mode": "light",
+          "bg": "#EAF0F7",
+          "surface": "#FFFFFF",
+          "surface2": "#F2F6FB",
+          "ink": "#0F1B2D",
+          "muted": "#56657A",
+          "line": "#D8E1EC",
+          "accent": "#2563EB",
+          "accent2": "#F97362",
+          "accentInk": "#FFFFFF"
+        },
+        "style": {
+          "key": "soft",
+          "name": "Soft UI",
+          "radius": 28,
+          "border": 0,
+          "shadow": "0 30px 60px -20px rgba(0,0,0,.25)",
+          "heading": "Inter",
+          "weight": 700,
+          "tracking": -1.5
+        },
+        "content": {
+          "greeting": "Good night, Reem",
+          "heroTitle": "Last night",
+          "heroValue": "7h 38m",
+          "heroSub": "Sleep score 90",
+          "chips": [
+            "Sounds",
+            "Stories",
+            "Alarms"
+          ],
+          "list": [
+            {
+              "title": "Rain on leaves",
+              "sub": "Ambient · 45 min",
+              "meta": "Play",
+              "icon": "drop"
+            },
+            {
+              "title": "Wind-down breathing",
+              "sub": "Guided · 6 min",
+              "meta": "Play",
+              "icon": "heart"
+            },
+            {
+              "title": "Smart alarm",
+              "sub": "06:30 – 07:00",
+              "meta": "On",
+              "icon": "bell"
+            }
+          ],
+          "detail": {
+            "title": "Sleep stages",
+            "subtitle": "Thursday night",
+            "stats": [
+              [
+                "Deep",
+                "2h 39m"
+              ],
+              [
+                "REM",
+                "1h 32m"
+              ],
+              [
+                "Awake",
+                "18m"
+              ]
+            ],
+            "progress": 84,
+            "cta": "See full report"
+          },
+          "stats": {
+            "title": "Weekly average",
+            "value": "6h 30m",
+            "bars": [
+              80,
+              57,
+              68,
+              98,
+              83,
+              97,
+              74
+            ],
+            "label": "Hours slept"
+          }
+        },
+        "seed": "2026-12-24:60#0"
+      },
+      "createdAt": "2026-12-24T19:16:23.774Z",
+      "log": [
+        {
+          "at": "2026-12-24T19:16:23.774Z",
+          "msg": "idea chosen: mobile / sleep / soft / arctic"
+        },
+        {
+          "at": "2026-12-24T19:17:18.813Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-24T19:17:20.373Z",
+          "msg": "QA 23/24 passed"
+        },
+        {
+          "at": "2026-12-24T19:17:20.377Z",
+          "msg": "QA failed: true peak ≤ −0.5 dBTP"
+        }
+      ],
+      "updatedAt": "2026-12-24T19:17:20.377Z",
+      "copy": {
+        "title": "عندك فكرة تطبيق؟ نصممه لك باحترافية ✨",
+        "caption": "عندك فكرة تطبيق؟ نصممه لك باحترافية ✨\n\nوش تحصل معنا:\n✅ واجهات iOS و Android\n✅ تجربة استخدام سهلة\n✅ ملفات جاهزة للمبرمج\n\nاحفظ الفيديو، وتواصل معانا على الخاص لمشروعك 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C061) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#mobileapp #appdesign #uidesign #softui #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#mobileapp",
+          "#appdesign",
+          "#uidesign",
+          "#softui",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-24-C061/2026-12-24-C061.mp4",
+        "sha256": "039b97b96d931519fc770855759471c3731fb858b28223f7507723554d9acfc8",
+        "bytes": 4705700,
+        "thumb": "out/2026-12-24-C061/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "4.71 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.6 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": false,
+          "detail": "0.8 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "37 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "403 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#mobileapp #appdesign #uidesign #softui #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "d1a49be9c9e3a917"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "039b97b96d93"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-C062",
+      "date": "2026-12-24",
+      "status": "test",
+      "idea": {
+        "category": "dashboard",
+        "subjectKey": "clinic",
+        "styleKey": "glass",
+        "paletteKey": "emerald-night",
+        "fingerprint": "188c7888f0dee6e9",
+        "conceptNo": 62,
+        "code": "C062",
+        "date": "2026-12-24",
+        "brand": "Carely",
+        "subject": {
+          "ar": "لوحة تحكم لعيادة ومواعيد المرضى",
+          "en": "Clinic scheduling"
+        },
+        "categoryMeta": {
+          "ar": "لوحة تحكم",
+          "en": "Dashboard"
+        },
+        "icon": "heart",
+        "shape": null,
+        "palette": {
+          "key": "emerald-night",
+          "name": "Emerald Night",
+          "mode": "dark",
+          "bg": "#06140F",
+          "surface": "#0D221A",
+          "surface2": "#133026",
+          "ink": "#E9FBF2",
+          "muted": "#86B3A0",
+          "line": "#1C3F32",
+          "accent": "#2BD98A",
+          "accent2": "#F2C14E",
+          "accentInk": "#06140F"
+        },
+        "style": {
+          "key": "glass",
+          "name": "Glassmorphism",
+          "radius": 32,
+          "border": 1,
+          "shadow": "0 40px 80px -30px rgba(0,0,0,.45)",
+          "heading": "Inter",
+          "weight": 600,
+          "tracking": -1.2,
+          "glass": true
+        },
+        "content": {
+          "title": "Clinic today",
+          "nav": [
+            "Schedule",
+            "Patients",
+            "Doctors",
+            "Rooms",
+            "Reports"
+          ],
+          "kpis": [
+            {
+              "label": "Appointments",
+              "value": "138",
+              "delta": "+12%"
+            },
+            {
+              "label": "Avg. wait",
+              "value": "16 min",
+              "delta": "-2 min"
+            },
+            {
+              "label": "No-shows",
+              "value": "5.2%",
+              "delta": "-1.3%"
+            },
+            {
+              "label": "Room use",
+              "value": "74%",
+              "delta": "+3%"
+            }
+          ],
+          "series": [
+            37,
+            44,
+            48,
+            49,
+            51,
+            58,
+            63,
+            73,
+            80,
+            84,
+            93,
+            94
+          ],
+          "series2": [
+            13,
+            16,
+            20,
+            24,
+            27,
+            28,
+            30,
+            28,
+            32,
+            33,
+            35,
+            38
+          ],
+          "bars": [
+            {
+              "label": "Dental",
+              "value": 37
+            },
+            {
+              "label": "Derma",
+              "value": 51
+            },
+            {
+              "label": "Pediatrics",
+              "value": 71
+            },
+            {
+              "label": "General",
+              "value": 62
+            }
+          ],
+          "table": [
+            [
+              "09:30",
+              "Dental",
+              "Room 2",
+              "Checked in"
+            ],
+            [
+              "10:00",
+              "Pediatrics",
+              "Room 5",
+              "Waiting"
+            ],
+            [
+              "10:15",
+              "General",
+              "Room 1",
+              "In session"
+            ],
+            [
+              "10:45",
+              "Derma",
+              "Room 3",
+              "Booked"
+            ]
+          ]
+        },
+        "seed": "2026-12-24:61#0"
+      },
+      "createdAt": "2026-12-24T19:17:21.451Z",
+      "log": [
+        {
+          "at": "2026-12-24T19:17:21.451Z",
+          "msg": "idea chosen: dashboard / clinic / glass / emerald-night"
+        },
+        {
+          "at": "2026-12-24T19:18:15.493Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-24T19:18:16.949Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-24T19:18:16.954Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-24T19:18:16.954Z",
+      "copy": {
+        "title": "تصميم لوحات التحكم باحترافية 🔥",
+        "caption": "تصميم لوحات التحكم باحترافية 🔥\n\nوش تحصل معنا:\n✅ مؤشرات واضحة بنظرة\n✅ رسوم بيانية سهلة القراءة\n✅ نظام تصميم قابل للتوسع\n\nتبي تصميم زي كذا لمشروعك؟ تواصل معانا على الخاص 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C062) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#dashboard #dashboarddesign #saasdesign #glassmorphism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#dashboard",
+          "#dashboarddesign",
+          "#saasdesign",
+          "#glassmorphism",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-24-C062/2026-12-24-C062.mp4",
+        "sha256": "e5bd962d042bf15e36ad9918f6d88d0ef1d780636486e3c57cc89e596e097efc",
+        "bytes": 3983086,
+        "thumb": "out/2026-12-24-C062/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "3.98 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.7 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-2.3 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "31 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "422 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#dashboard #dashboarddesign #saasdesign #glassmorphism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "188c7888f0dee6e9"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "e5bd962d042b"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-24"
+        }
+      ],
+      "plannedAt": "2026-12-24T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/51651063771"
     }
   ]
 }

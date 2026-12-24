@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:54:00.353Z",
+  "generatedAt": "2026-12-24T19:18:16.962Z",
   "repo": "tamimbuteful1-prog/design-autopilot",
   "control": {
     "paused": false,
@@ -19,6 +19,86 @@
     "timezone": "Asia/Riyadh"
   },
   "entries": [
+    {
+      "id": "2026-12-24-C062",
+      "date": "2026-12-24",
+      "code": "C062",
+      "category": {
+        "ar": "لوحة تحكم",
+        "en": "Dashboard"
+      },
+      "subject": {
+        "ar": "لوحة تحكم لعيادة ومواعيد المرضى",
+        "en": "Clinic scheduling"
+      },
+      "brand": "Carely",
+      "style": "Glassmorphism",
+      "palette": {
+        "name": "Emerald Night",
+        "colors": [
+          "#06140F",
+          "#2BD98A",
+          "#F2C14E",
+          "#E9FBF2"
+        ]
+      },
+      "status": "test",
+      "title": "تصميم لوحات التحكم باحترافية 🔥",
+      "videoUrl": null,
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/51651063771",
+      "plannedAt": "2026-12-24T16:00:00.000Z",
+      "buffer": null,
+      "issue": null,
+      "qa": {
+        "passed": 24,
+        "total": 24,
+        "failed": []
+      },
+      "error": null,
+      "updatedAt": "2026-12-24T19:18:16.954Z",
+      "thumb": "thumbs/2026-12-24-C062.jpg"
+    },
+    {
+      "id": "2026-12-24-C061",
+      "date": "2026-12-24",
+      "code": "C061",
+      "category": {
+        "ar": "تطبيق جوال",
+        "en": "Mobile App"
+      },
+      "subject": {
+        "ar": "تطبيق لتتبع النوم",
+        "en": "Sleep tracker"
+      },
+      "brand": "Nocturne",
+      "style": "Soft UI",
+      "palette": {
+        "name": "Arctic",
+        "colors": [
+          "#EAF0F7",
+          "#2563EB",
+          "#F97362",
+          "#0F1B2D"
+        ]
+      },
+      "status": "qa_failed",
+      "title": "عندك فكرة تطبيق؟ نصممه لك باحترافية ✨",
+      "videoUrl": null,
+      "runUrl": null,
+      "plannedAt": null,
+      "buffer": null,
+      "issue": null,
+      "qa": {
+        "passed": 23,
+        "total": 24,
+        "failed": [
+          "true peak ≤ −0.5 dBTP"
+        ]
+      },
+      "error": null,
+      "updatedAt": "2026-12-24T19:17:20.377Z",
+      "thumb": "thumbs/2026-12-24-C061.jpg"
+    },
     {
       "id": "2026-12-23-C060",
       "date": "2026-12-23",
