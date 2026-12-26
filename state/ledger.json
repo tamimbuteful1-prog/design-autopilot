@@ -16720,6 +16720,251 @@
       ],
       "plannedAt": "2026-12-25T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/51833269704"
+    },
+    {
+      "id": "2026-12-26-C064",
+      "date": "2026-12-26",
+      "status": "test",
+      "idea": {
+        "category": "uiux",
+        "subjectKey": "search",
+        "styleKey": "brutal",
+        "paletteKey": "sage-light",
+        "fingerprint": "32a3e64618f8efad",
+        "conceptNo": 64,
+        "code": "C064",
+        "date": "2026-12-26",
+        "brand": "Findr",
+        "subject": {
+          "ar": "تجربة بحث وتصفية ذكية",
+          "en": "Search & filter experience"
+        },
+        "categoryMeta": {
+          "ar": "تجربة مستخدم UI/UX",
+          "en": "UI/UX Flow"
+        },
+        "icon": "search",
+        "shape": null,
+        "palette": {
+          "key": "sage-light",
+          "name": "Sage",
+          "mode": "light",
+          "bg": "#EEF1EA",
+          "surface": "#FFFFFF",
+          "surface2": "#F5F7F2",
+          "ink": "#18211B",
+          "muted": "#5D6B60",
+          "line": "#DCE3D8",
+          "accent": "#2F6B4F",
+          "accent2": "#E8B04B",
+          "accentInk": "#FFFFFF"
+        },
+        "style": {
+          "key": "brutal",
+          "name": "Neo-Brutalism",
+          "radius": 6,
+          "border": 3,
+          "shadow": "10px 10px 0 0 var(--ink)",
+          "heading": "Space Grotesk",
+          "weight": 700,
+          "tracking": -1
+        },
+        "content": {
+          "flow": [
+            {
+              "title": "Search",
+              "body": "Recent and trending suggestions as you type.",
+              "cta": "Search"
+            },
+            {
+              "title": "Refine results",
+              "body": "128 results · sorted by relevance",
+              "cta": "Show 42 results",
+              "options": [
+                "Under 200 SAR",
+                "Rated 4+",
+                "Nearby",
+                "Open now"
+              ]
+            },
+            {
+              "title": "Saved search",
+              "body": "We'll notify you when new matches appear.",
+              "cta": "Got it"
+            }
+          ],
+          "principle": [
+            "Recognition over recall",
+            "Live result counts",
+            "Reversible filters"
+          ]
+        },
+        "seed": "2026-12-26:63#0"
+      },
+      "createdAt": "2026-12-26T17:51:40.055Z",
+      "log": [
+        {
+          "at": "2026-12-26T17:51:40.055Z",
+          "msg": "idea chosen: uiux / search / brutal / sage-light"
+        },
+        {
+          "at": "2026-12-26T17:52:23.657Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-26T17:52:25.001Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-26T17:52:25.006Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-26T17:52:25.006Z",
+      "copy": {
+        "title": "خدمة تجربة المستخدم UI/UX — وش نقدم لك؟",
+        "caption": "خدمة تجربة المستخدم UI/UX — وش نقدم لك؟\n\nوش تحصل معنا:\n✅ دراسة رحلة المستخدم\n✅ نموذج تفاعلي قبل البرمجة\n✅ نظام تصميم متكامل\n\nجاهزين نبدأ مشروعك — تواصل معانا على الخاص 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C064) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#uiux #uxdesign #designsystem #neobrutalism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#uiux",
+          "#uxdesign",
+          "#designsystem",
+          "#neobrutalism",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-26-C064/2026-12-26-C064.mp4",
+        "sha256": "e0ebca444db933cf150d7b846238ccd61b965114fe9f5b3b9b85127b2a1ffa56",
+        "bytes": 4953154,
+        "thumb": "out/2026-12-26-C064/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "4.95 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.7 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-2.9 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "39 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "410 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#uiux #uxdesign #designsystem #neobrutalism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "32a3e64618f8efad"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "e0ebca444db9"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-26"
+        }
+      ],
+      "plannedAt": "2026-12-26T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/51985307090"
     }
   ]
 }
