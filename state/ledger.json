@@ -17205,6 +17205,231 @@
       ],
       "plannedAt": "2026-12-27T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/52150749308"
+    },
+    {
+      "id": "2026-12-29-C066",
+      "date": "2026-12-29",
+      "status": "test",
+      "idea": {
+        "category": "packaging",
+        "subjectKey": "chocolate",
+        "styleKey": "editorial",
+        "paletteKey": "emerald-night",
+        "fingerprint": "d2372ef732fbe7e4",
+        "conceptNo": 66,
+        "code": "C066",
+        "date": "2026-12-29",
+        "brand": "Nibs",
+        "subject": {
+          "ar": "تغليف لوح شوكولاتة",
+          "en": "Chocolate bar wrapper"
+        },
+        "categoryMeta": {
+          "ar": "تصميم تغليف",
+          "en": "Packaging"
+        },
+        "icon": "star",
+        "shape": "bar",
+        "palette": {
+          "key": "emerald-night",
+          "name": "Emerald Night",
+          "mode": "dark",
+          "bg": "#06140F",
+          "surface": "#0D221A",
+          "surface2": "#133026",
+          "ink": "#E9FBF2",
+          "muted": "#86B3A0",
+          "line": "#1C3F32",
+          "accent": "#2BD98A",
+          "accent2": "#F2C14E",
+          "accentInk": "#06140F"
+        },
+        "style": {
+          "key": "editorial",
+          "name": "Editorial",
+          "radius": 4,
+          "border": 1,
+          "shadow": "none",
+          "heading": "Playfair Display",
+          "weight": 600,
+          "tracking": -0.5
+        },
+        "content": {
+          "productName": "Sea Salt Caramel",
+          "descriptor": "Bean to bar · Small batch",
+          "notes": [
+            "Single origin cacao",
+            "Natural ingredients",
+            "Plastic-free wrap"
+          ],
+          "weight": "80 g"
+        },
+        "seed": "2026-12-29:65#0"
+      },
+      "createdAt": "2026-12-28T23:00:21.152Z",
+      "log": [
+        {
+          "at": "2026-12-28T23:00:21.152Z",
+          "msg": "idea chosen: packaging / chocolate / editorial / emerald-night"
+        },
+        {
+          "at": "2026-12-28T23:01:16.002Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-28T23:01:17.828Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-28T23:01:17.834Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-28T23:01:17.834Z",
+      "copy": {
+        "title": "تصميم التغليف باحترافية 🔥",
+        "caption": "تصميم التغليف باحترافية 🔥\n\nوش تحصل معنا:\n✅ ملصق يخطف العين على الرف\n✅ تشكيلة لكل النكهات\n✅ ملفات جاهزة للطباعة\n\nجاهزين نبدأ مشروعك — تواصل معانا على الخاص 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C066) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#packagingdesign #branding #labeldesign #editorialdesign #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#packagingdesign",
+          "#branding",
+          "#labeldesign",
+          "#editorialdesign",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-29-C066/2026-12-29-C066.mp4",
+        "sha256": "52815aa7a5a83189d0db697bfa8d4469b4800f328f352917877d3e425a25549a",
+        "bytes": 4256583,
+        "thumb": "out/2026-12-29-C066/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "4.26 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.7 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-2.2 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "26 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "411 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#packagingdesign #branding #labeldesign #editorialdesign #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "d2372ef732fbe7e4"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "52815aa7a5a8"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-29"
+        }
+      ],
+      "plannedAt": "2026-12-29T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/52404065938"
     }
   ]
 }
