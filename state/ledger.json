@@ -17711,6 +17711,325 @@
       ],
       "plannedAt": "2026-12-30T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/52828064459"
+    },
+    {
+      "id": "2026-12-31-C068",
+      "date": "2026-12-31",
+      "status": "test",
+      "idea": {
+        "category": "dashboard",
+        "subjectKey": "energy",
+        "styleKey": "minimal",
+        "paletteKey": "arctic",
+        "fingerprint": "2bb3320be09cf8a9",
+        "conceptNo": 68,
+        "code": "C068",
+        "date": "2026-12-31",
+        "brand": "Lumen OS",
+        "subject": {
+          "ar": "لوحة تحكم لمراقبة استهلاك الطاقة",
+          "en": "Smart building energy"
+        },
+        "categoryMeta": {
+          "ar": "لوحة تحكم",
+          "en": "Dashboard"
+        },
+        "icon": "bolt",
+        "shape": null,
+        "palette": {
+          "key": "arctic",
+          "name": "Arctic",
+          "mode": "light",
+          "bg": "#EAF0F7",
+          "surface": "#FFFFFF",
+          "surface2": "#F2F6FB",
+          "ink": "#0F1B2D",
+          "muted": "#56657A",
+          "line": "#D8E1EC",
+          "accent": "#2563EB",
+          "accent2": "#F97362",
+          "accentInk": "#FFFFFF"
+        },
+        "style": {
+          "key": "minimal",
+          "name": "Swiss Minimal",
+          "radius": 14,
+          "border": 1,
+          "shadow": "0 1px 0 rgba(0,0,0,.04)",
+          "heading": "Space Grotesk",
+          "weight": 600,
+          "tracking": -1.2
+        },
+        "content": {
+          "title": "Energy monitor",
+          "nav": [
+            "Overview",
+            "Floors",
+            "Devices",
+            "Alerts",
+            "Billing"
+          ],
+          "kpis": [
+            {
+              "label": "Usage today",
+              "value": "2118 kWh",
+              "delta": "-10%"
+            },
+            {
+              "label": "Solar share",
+              "value": "21%",
+              "delta": "+7%"
+            },
+            {
+              "label": "Peak load",
+              "value": "130 kW",
+              "delta": "-1%"
+            },
+            {
+              "label": "CO₂ saved",
+              "value": "2.1 t",
+              "delta": "+6%"
+            }
+          ],
+          "series": [
+            57,
+            60,
+            64,
+            57,
+            52,
+            53,
+            46,
+            42,
+            42,
+            41,
+            41,
+            43
+          ],
+          "series2": [
+            21,
+            20,
+            22,
+            27,
+            31,
+            33,
+            36,
+            35,
+            39,
+            42,
+            43,
+            49
+          ],
+          "bars": [
+            {
+              "label": "HVAC",
+              "value": 71
+            },
+            {
+              "label": "Lighting",
+              "value": 41
+            },
+            {
+              "label": "IT",
+              "value": 59
+            },
+            {
+              "label": "Other",
+              "value": 19
+            }
+          ],
+          "table": [
+            [
+              "Floor 12",
+              "HVAC",
+              "273 kWh",
+              "Normal"
+            ],
+            [
+              "Floor 08",
+              "Lighting",
+              "74 kWh",
+              "Normal"
+            ],
+            [
+              "Server room",
+              "IT",
+              "344 kWh",
+              "High"
+            ],
+            [
+              "Lobby",
+              "HVAC",
+              "123 kWh",
+              "Normal"
+            ]
+          ]
+        },
+        "seed": "2026-12-31:67#0"
+      },
+      "createdAt": "2026-12-31T20:15:28.424Z",
+      "log": [
+        {
+          "at": "2026-12-31T20:15:28.424Z",
+          "msg": "idea chosen: dashboard / energy / minimal / arctic"
+        },
+        {
+          "at": "2026-12-31T20:16:11.905Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2026-12-31T20:16:13.168Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2026-12-31T20:16:13.173Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2026-12-31T20:16:13.173Z",
+      "copy": {
+        "title": "بياناتك مبعثرة؟ نصمم لك لوحة تحكم واضحة ✨",
+        "caption": "بياناتك مبعثرة؟ نصمم لك لوحة تحكم واضحة ✨\n\nوش تحصل معنا:\n✅ مؤشرات واضحة بنظرة\n✅ رسوم بيانية سهلة القراءة\n✅ نظام تصميم قابل للتوسع\n\nجاهزين نبدأ مشروعك — تواصل معانا على الخاص 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C068) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#dashboard #dashboarddesign #saasdesign #minimaldesign #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#dashboard",
+          "#dashboarddesign",
+          "#saasdesign",
+          "#minimaldesign",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2026-12-31-C068/2026-12-31-C068.mp4",
+        "sha256": "d8f8fcb150ab5dc616410b3027714b6531d38035a10d8c141404a422b51a7c79",
+        "bytes": 3856789,
+        "thumb": "out/2026-12-31-C068/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "3.86 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.7 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-2.9 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "41 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "427 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#dashboard #dashboarddesign #saasdesign #minimaldesign #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "2bb3320be09cf8a9"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "d8f8fcb150ab"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2026-12-31"
+        }
+      ],
+      "plannedAt": "2026-12-31T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/53031543930"
     }
   ]
 }
