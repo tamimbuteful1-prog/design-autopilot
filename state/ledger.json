@@ -18030,6 +18030,271 @@
       ],
       "plannedAt": "2026-12-31T16:00:00.000Z",
       "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/53031543930"
+    },
+    {
+      "id": "2027-01-01-C069",
+      "date": "2027-01-01",
+      "status": "test",
+      "idea": {
+        "category": "website",
+        "subjectKey": "architecture",
+        "styleKey": "glass",
+        "paletteKey": "sand-navy",
+        "fingerprint": "f5693fa22a4b12fc",
+        "conceptNo": 69,
+        "code": "C069",
+        "date": "2027-01-01",
+        "brand": "Mabna Studio",
+        "subject": {
+          "ar": "موقع لاستوديو معماري",
+          "en": "Architecture studio"
+        },
+        "categoryMeta": {
+          "ar": "موقع إلكتروني",
+          "en": "Website"
+        },
+        "icon": "home",
+        "shape": null,
+        "palette": {
+          "key": "sand-navy",
+          "name": "Sand & Navy",
+          "mode": "light",
+          "bg": "#EFE9DF",
+          "surface": "#FBF8F3",
+          "surface2": "#E8E0D2",
+          "ink": "#14213D",
+          "muted": "#5F6578",
+          "line": "#DDD3C3",
+          "accent": "#14213D",
+          "accent2": "#D98E04",
+          "accentInk": "#FBF8F3"
+        },
+        "style": {
+          "key": "glass",
+          "name": "Glassmorphism",
+          "radius": 32,
+          "border": 1,
+          "shadow": "0 40px 80px -30px rgba(0,0,0,.45)",
+          "heading": "Inter",
+          "weight": 600,
+          "tracking": -1.2,
+          "glass": true
+        },
+        "content": {
+          "nav": [
+            "Work",
+            "Studio",
+            "Process",
+            "Contact"
+          ],
+          "heroTitle": "Spaces shaped by light and silence",
+          "heroSub": "Residential and cultural architecture across the Gulf.",
+          "cta": "View projects",
+          "features": [
+            {
+              "title": "Concept",
+              "body": "Site studies, massing and narrative.",
+              "icon": "star"
+            },
+            {
+              "title": "Design",
+              "body": "Detailed drawings and material palettes.",
+              "icon": "grid"
+            },
+            {
+              "title": "Delivery",
+              "body": "Coordination through handover.",
+              "icon": "check"
+            }
+          ],
+          "stats": [
+            [
+              "14",
+              "Years"
+            ],
+            [
+              "120+",
+              "Spaces"
+            ],
+            [
+              "9",
+              "Awards"
+            ]
+          ],
+          "pricing": null,
+          "steps": [
+            "Brief",
+            "Concept",
+            "Develop",
+            "Build"
+          ]
+        },
+        "seed": "2027-01-01:68#0"
+      },
+      "createdAt": "2027-01-01T20:31:29.707Z",
+      "log": [
+        {
+          "at": "2027-01-01T20:31:29.707Z",
+          "msg": "idea chosen: website / architecture / glass / sand-navy"
+        },
+        {
+          "at": "2027-01-01T20:32:37.993Z",
+          "msg": "rendered"
+        },
+        {
+          "at": "2027-01-01T20:32:39.294Z",
+          "msg": "QA 24/24 passed"
+        },
+        {
+          "at": "2027-01-01T20:32:39.299Z",
+          "msg": "TEST mode: QA passed; upload and publishing skipped"
+        }
+      ],
+      "updatedAt": "2027-01-01T20:32:39.299Z",
+      "copy": {
+        "title": "تصميم المواقع وصفحات الهبوط باحترافية 🔥",
+        "caption": "تصميم المواقع وصفحات الهبوط باحترافية 🔥\n\nوش تحصل معنا:\n✅ صفحة رئيسية تقنع الزائر\n✅ تصميم متجاوب مع الجوال\n✅ جاهز للتطوير مباشرة\n\nتبي تصميم زي كذا لمشروعك؟ تواصل معانا على الخاص 📩\n\nℹ️ التصميم المعروض مفاهيمي (Concept C069) لعلامة خيالية، وليس مشروعًا منفذًا لعميل.\n🤖 أُنتج هذا المحتوى بمساعدة أدوات الذكاء الاصطناعي.\n\n#webdesign #landingpage #websitedesign #glassmorphism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration",
+        "hashtags": [
+          "#webdesign",
+          "#landingpage",
+          "#websitedesign",
+          "#glassmorphism",
+          "#تصميم",
+          "#مصمم_مستقل",
+          "#freelancedesigner",
+          "#designinspiration"
+        ]
+      },
+      "video": {
+        "file": "out/2027-01-01-C069/2027-01-01-C069.mp4",
+        "sha256": "dffff49a1e8f076daf1ec5095f37b06e25800e86bd2ddc2c4e1595429de110c6",
+        "bytes": 4712231,
+        "thumb": "out/2027-01-01-C069/thumb.jpg"
+      },
+      "qa": [
+        {
+          "name": "file size 0.3–50 MB",
+          "ok": true,
+          "detail": "4.71 MB"
+        },
+        {
+          "name": "video stream H.264",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "name": "resolution 1080×1920",
+          "ok": true,
+          "detail": "1080×1920"
+        },
+        {
+          "name": "pixel format yuv420p",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "name": "frame rate 30 fps",
+          "ok": true,
+          "detail": "30.00"
+        },
+        {
+          "name": "duration 10–15s",
+          "ok": true,
+          "detail": "14.00s"
+        },
+        {
+          "name": "audio stream AAC",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "name": "moov atom at start (faststart)",
+          "ok": true,
+          "detail": "web-optimised"
+        },
+        {
+          "name": "loudness −18…−10 LUFS",
+          "ok": true,
+          "detail": "-12.7 LUFS"
+        },
+        {
+          "name": "true peak ≤ −0.5 dBTP",
+          "ok": true,
+          "detail": "-3.1 dBTP"
+        },
+        {
+          "name": "no black frames",
+          "ok": true,
+          "detail": "0.00s black"
+        },
+        {
+          "name": "no frozen segments > 1.5s",
+          "ok": true,
+          "detail": "motion throughout"
+        },
+        {
+          "name": "title 8–80 chars",
+          "ok": true,
+          "detail": "40 chars"
+        },
+        {
+          "name": "caption ≤ 2200 chars",
+          "ok": true,
+          "detail": "430 chars"
+        },
+        {
+          "name": "3–10 hashtags",
+          "ok": true,
+          "detail": "8"
+        },
+        {
+          "name": "hashtags well-formed",
+          "ok": true,
+          "detail": "#webdesign #landingpage #websitedesign #glassmorphism #تصميم #مصمم_مستقل #freelancedesigner #designinspiration"
+        },
+        {
+          "name": "no duplicate hashtags",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "concept disclaimer present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no client-work claims",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "no links or emails",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "idea not used before",
+          "ok": true,
+          "detail": "f5693fa22a4b12fc"
+        },
+        {
+          "name": "video file is unique",
+          "ok": true,
+          "detail": "dffff49a1e8f"
+        },
+        {
+          "name": "caption not reused",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "one video per day",
+          "ok": true,
+          "detail": "2027-01-01"
+        }
+      ],
+      "plannedAt": "2027-01-01T16:00:00.000Z",
+      "runUrl": "https://github.com/tamimbuteful1-prog/design-autopilot/actions/runs/53195459838"
     }
   ]
 }
